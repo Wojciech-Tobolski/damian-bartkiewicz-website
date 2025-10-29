@@ -5,6 +5,7 @@
 Tworzę **profesjonalną stronę wizytówkę** dla **lek. Damiana Bartkiewicza** - lekarza ortopedy i specjalisty medycyny sportowej.
 
 ### Kim jest klient:
+
 - **Specjalista ortopedii i traumatologii** narządu ruchu
 - **Szef Sztabu Medycznego** KKS Lech Poznań (klub piłkarski Ekstraklasy)
 - **Licencjonowany lekarz PZPN** (Polski Związek Piłki Nożnej)
@@ -16,6 +17,7 @@ Tworzę **profesjonalną stronę wizytówkę** dla **lek. Damiana Bartkiewicza**
 ## 🎯 CEL STRONY:
 
 Strona ma pomóc w:
+
 1. **Przyciągnięciu pacjentów** szukających ortopedy w Poznaniu
 2. **Budowaniu zaufania** - pokazanie doświadczenia w sporcie
 3. **Ułatwieniu umówienia wizyty** - integracja z ZnanyLekarz.pl
@@ -27,47 +29,56 @@ Strona ma pomóc w:
 ## 📄 STRUKTURA STRONY (one-page):
 
 ### 1. **Hero** - Główna wizytówka
+
 - Zdjęcie profilowe Damiana
 - Krótkie przedstawienie
 - CTA: "Umów wizytę" → ZnanyLekarz.pl
 - Loga: Lech Poznań + PZPN
 
 ### 2. **O mnie** - Bio i specjalizacje
+
 - Wprowadzenie kim jest
 - 4 główne specjalizacje (z fotorealistycznymi zdjęciami)
 - Statystyki: 5+ lat w Lechu, 100+ zawodników, 252 opinie
 
 ### 3. **Lech Poznań** - Kariera w klubie
+
 - Historia od 2019 roku
 - Rozgrywki: Liga Mistrzów, Europa, Konferencja
 - Obecna funkcja: Szef Sztabu Medycznego
 - Galeria 4 zdjęć z meczów
 
 ### 4. **PZPN** - Współpraca z reprezentacją
+
 - Od 2022 roku szkolenia lekarzy
 - Galeria 3 zdjęć z konferencji PZPN
 
 ### 5. **Beach Soccer** - Kadra kobiet
+
 - Opieka nad kadrą od 2023
 - Osiągnięcia: Mistrzostwo Europy, Puchar Europy
 - Galeria 3 zdjęć
 
 ### 6. **Medycyna Sportowa** - Oferta dla sportowców
+
 - 6 usług (z fotorealistycznymi zdjęciami)
 - Certyfikat PTMS - orzekanie do 23 lat
 - Badania, konsultacje, terapie
 
 ### 7. **Zabiegi Operacyjne** - Zakres zabiegów
+
 - 6 kategorii: Bark, Ręka, Łokieć, Kolano, Stopa, Medycyna regeneracyjna
 - Galeria 4 zdjęć z sali operacyjnej
 - Szczegółowa lista procedur
 
 ### 8. **Konferencje i Kursy** - Rozwój zawodowy
+
 - Międzynarodowe kursy (Monachium, itp.)
 - Członkostwa w towarzystwach naukowych
 - Galeria 3 zdjęć z konferencji
 
 ### 9. **Kontakt** - Umówienie wizyty
+
 - Duża karta CTA → ZnanyLekarz (zielona)
 - 4 wizualne karty usług (z fotorealistycznymi zdjęciami)
 - 6 lokalizacji przyjęć (lista klikalna)
@@ -75,6 +86,7 @@ Strona ma pomóc w:
 - Partnerzy
 
 ### 10. **Footer** - Informacje końcowe
+
 - Linki, dane kontaktowe, Nr PWZ
 
 ---
@@ -84,20 +96,24 @@ Strona ma pomóc w:
 ### Kolorystyka (3 palety):
 
 **1. Lech Poznań (główna):**
+
 - Niebieski: #005CAB
 - Ciemny niebieski: #003D7A
 - Złoty: #D4AF37
 
 **2. ZnanyLekarz (akcent):**
+
 - Zielony: #00C9A7 (tylko przy "Umów wizytę")
 - Używany w: przyciskach CTA, logo ZnanyLekarz, kartach lokalizacji
 
 **3. Ciemny motyw (opcjonalny):**
+
 - Tło granatowe: #0A1628
 - Tekst jasny: #E8F0FE
 - Przełącznik ☀️/🌙 w nawigacji
 
 ### Typografia:
+
 - Font: Montserrat (Google Fonts)
 - Nagłówki: 700-800 weight
 - Tekst: 400-500 weight
@@ -107,6 +123,7 @@ Strona ma pomóc w:
 ## 📸 ZAWARTOŚĆ (zdjęcia):
 
 ### Prawdziwe zdjęcia Damiana (31 sztuk):
+
 - 1 zdjęcie profilowe
 - 8 zdjęć z Lechem Poznań (mecze, mistrzostwa)
 - 3 zdjęcia PZPN (konferencje)
@@ -117,6 +134,7 @@ Strona ma pomóc w:
 - 3 loga (Lech, PZPN, ZnanyLekarz)
 
 ### Fotorealistyczne zdjęcia AI (do wygenerowania):
+
 - 4 zdjęcia specjalizacji (gabinet, sprzęt)
 - 6 zdjęć usług medycyny sportowej
 - 4 zdjęcia usług w kontakcie
@@ -129,12 +147,14 @@ Strona ma pomóc w:
 ## 🔗 INTEGRACJE:
 
 ### ZnanyLekarz.pl:
+
 - Główny portal rezerwacji wizyt w Polsce
 - Profil Damiana: https://www.znanylekarz.pl/damian-bartkiewicz/ortopeda/dabrowa2
 - 252 pozytywne opinie pacjentów
 - 6 lokalizacji przyjęć
 
 ### Lokalizacje przyjęć:
+
 1. Centrum Medyczne NeuroTeam - Poznań
 2. Centrum Medyczne Sprawni - Poznań
 3. Medeor Clinic - Poznań
@@ -147,16 +167,18 @@ Strona ma pomóc w:
 ## 🎯 GRUPA DOCELOWA:
 
 ### Główni odbiorcy:
+
 1. **Sportowcy** (amatorzy i profesjonaliści)
    - Piłkarze szukający specjalisty
    - Osoby aktywne fizycznie z kontuzjami
-   
 2. **Pacjenci z problemami ortopedycznymi**
+
    - Ból barku, kolana, ręki
    - Potrzeba artroskopii
    - Medycyna regeneracyjna (PRP)
 
 3. **Rodzice dzieci uprawiających sport**
+
    - Badania sportowe do 23 lat
    - Certyfikat PTMS
 
@@ -171,17 +193,20 @@ Strona ma pomóc w:
 
 ### Co strona ma przekazywać:
 
-1. **Ekspert od sportu** 
+1. **Ekspert od sportu**
+
    - Doświadczenie w Lech Poznań (Liga Mistrzów!)
    - PZPN i kadry narodowe
    - "Jeśli leczy piłkarzy Lecha, to najlepszy"
 
 2. **Nowoczesne metody**
+
    - Artroskopia (małoinwazyjne)
    - Medycyna regeneracyjna (PRP, biologiczne)
    - USG w diagnostyce
 
 3. **Ciągły rozwój**
+
    - Międzynarodowe konferencje
    - Członkostwa w towarzystwach naukowych
    - Najnowsza wiedza medyczna
@@ -198,21 +223,25 @@ Strona ma pomóc w:
 ### Co wyróżnia tę stronę:
 
 1. **Dual branding:**
+
    - Niebieski Lecha (autorytet sportowy)
    - Zielony ZnanyLekarz (łatwość umówienia)
 
 2. **Storytelling przez zdjęcia:**
+
    - Lech Poznań → prestiż
    - PZPN → ekspertyza
    - Beach Soccer → sukcesy
    - Konferencje → rozwój
 
 3. **Ciemny motyw:**
+
    - Granatowy (nie czarny!)
    - Dla użytkowników przeglądających wieczorem
    - Zachowana czytelność
 
 4. **Interaktywna mapa:**
+
    - 6 pinezek (lokalizacje)
    - Kliknięcie karty → pinezka zmienia kolor
    - Bez przekierowań, wszystko na stronie
@@ -236,6 +265,7 @@ Strona ma pomóc w:
 ## 📊 METRYKI SUKCESU:
 
 Strona powinna pomóc w:
+
 - ✅ Zwiększeniu liczby pacjentów z wyszukiwarki
 - ✅ Budowaniu wizerunku eksperta sportowego
 - ✅ Ułatwieniu rezerwacji przez ZnanyLekarz
@@ -247,11 +277,13 @@ Strona powinna pomóc w:
 ## 🎨 OBECNY STAN:
 
 ### Wersja 1 (na Git): Emoji ikony
+
 - Funkcjonalnie kompletna
 - Emoji w specjalizacjach i usługach
 - Może wyglądać mniej profesjonalnie
 
 ### Wersja 2 (w trakcie): Fotorealistyczne zdjęcia
+
 - Leonardo.AI do generowania zdjęć medycznych
 - Gabinety, sprzęt, sale zabiegowe
 - Bardziej profesjonalny wygląd
@@ -262,12 +294,14 @@ Strona powinna pomóc w:
 ## 💬 TONE OF VOICE:
 
 ### Jak strona powinna brzmieć:
+
 - **Profesjonalnie** ale **przystępnie**
 - **Autorytatywnie** (Lech, PZPN) ale **ciepło**
 - **Ekspercko** ale **zrozumiale**
 - **Medycznie** ale **bez żargonu**
 
 Przykład dobrego tekstu:
+
 > "Do moich szczególnych zainteresowań należy leczenie artroskopowe stawu kolanowego, barkowego i skokowego oraz medycyna regeneracyjna."
 
 ❌ Za formalne: "Specjalizuję się w procedurach artroskopowych..."
@@ -286,4 +320,3 @@ Przykład dobrego tekstu:
 ---
 
 **To jest strona medyczna dla lekarza ortopedy specjalizującego się w sporcie. Pomóż mi uczynić ją profesjonalną, czytelną i przekonującą dla pacjentów!** 🏥✨
-
