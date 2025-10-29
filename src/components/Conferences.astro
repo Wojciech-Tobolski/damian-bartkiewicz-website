@@ -1,0 +1,329 @@
+---
+
+---
+
+<section class="conferences" id="konferencje">
+  <div class="conference-bg">
+    <div class="overlay"></div>
+  </div>
+
+  <div class="container">
+    <div class="section-header-white">
+      <span class="section-label-white">Rozwój zawodowy</span>
+      <h2 class="section-title-white">Konferencje i Kursy</h2>
+    </div>
+
+    <div class="conferences-content">
+      <div class="intro-card">
+        <div class="intro-icon">🎓</div>
+        <div class="intro-text">
+          <h3>Nieustanny rozwój</h3>
+          <p>
+            Stale pogłębiam swoją wiedzę i umiejętności uczestnicząc w <strong
+              >międzynarodowych kursach i konferencjach</strong
+            >.
+          </p>
+          <p>
+            Dzięki szkoleniom PZPN, UEFA oraz międzynarodowym sympozjom
+            chirurgicznym, jestem na bieżąco z najnowszymi osiągnięciami w
+            medycynie sportowej i traumatologii.
+          </p>
+        </div>
+      </div>
+
+      <div class="conference-gallery">
+        <div class="conf-photo-wrapper">
+          <img
+            src="/images/conferences/conf-1.jpg"
+            alt="Konferencja"
+            class="conf-photo"
+          />
+          <div class="photo-overlay">
+            <p>Kursy zagraniczne</p>
+          </div>
+        </div>
+        <div class="conf-photo-wrapper">
+          <img
+            src="/images/conferences/conf-2.jpg"
+            alt="Konferencja"
+            class="conf-photo"
+          />
+          <div class="photo-overlay">
+            <p>Rozwój zawodowy</p>
+          </div>
+        </div>
+        <div class="conf-photo-wrapper">
+          <img
+            src="/images/conferences/conf-3.jpg"
+            alt="Konferencja"
+            class="conf-photo"
+          />
+          <div class="photo-overlay">
+            <p>Szkolenia PZPN</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="memberships">
+        <h3>Członkostwa w towarzystwach naukowych</h3>
+        <div class="membership-list">
+          <div class="membership-item">
+            <span class="check">✓</span>
+            <span>Polskie Towarzystwo Barku i Łokcia (PTBiŁ)</span>
+          </div>
+          <div class="membership-item">
+            <span class="check">✓</span>
+            <span>Polskie Towarzystwo Chirurgii Ręki (PTChR)</span>
+          </div>
+          <div class="membership-item">
+            <span class="check">✓</span>
+            <span
+              >Polskie Towarzystwo Ortopedyczne i Traumatologiczne (PTOiT)</span
+            >
+          </div>
+          <div class="membership-item">
+            <span class="check">✓</span>
+            <span>Polskie Towarzystwo Medycyny Sportowej (PTMS)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .conferences {
+    position: relative;
+    padding: 6rem 2rem;
+    overflow: hidden;
+  }
+
+  .conference-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      135deg,
+      var(--lech-dark-blue) 0%,
+      var(--lech-blue) 100%
+    );
+    z-index: -1;
+  }
+
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 35px,
+      rgba(255, 255, 255, 0.02) 35px,
+      rgba(255, 255, 255, 0.02) 70px
+    );
+  }
+
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .section-header-white {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+
+  .section-label-white {
+    display: inline-block;
+    color: var(--lech-gold);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title-white {
+    font-size: 3rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 1rem;
+  }
+
+  .conferences-content {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .intro-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 3rem;
+    border-radius: 25px;
+    display: flex;
+    gap: 2rem;
+    color: white;
+  }
+
+  .intro-icon {
+    font-size: 4rem;
+    flex-shrink: 0;
+  }
+
+  .intro-text h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--lech-gold);
+    margin-bottom: 1rem;
+  }
+
+  .intro-text p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 1rem;
+  }
+
+  .conference-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .conf-photo-wrapper {
+    position: relative;
+    aspect-ratio: 4/3;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 3px solid var(--lech-gold);
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .conf-photo-wrapper:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+  }
+
+  .conf-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .conf-photo-wrapper:hover .conf-photo {
+    transform: scale(1.1);
+  }
+
+  .photo-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    padding: 1.5rem;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+  }
+
+  .conf-photo-wrapper:hover .photo-overlay {
+    transform: translateY(0);
+  }
+
+  .photo-overlay p {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  .memberships {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 3rem;
+    border-radius: 25px;
+    color: white;
+  }
+
+  .memberships h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--lech-gold);
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .membership-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .membership-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+  }
+
+  .check {
+    font-size: 1.5rem;
+    color: var(--lech-gold);
+    font-weight: 700;
+  }
+
+  @media (max-width: 1024px) {
+    .conference-gallery {
+      grid-template-columns: 1fr;
+    }
+
+    .membership-list {
+      grid-template-columns: 1fr;
+    }
+
+    .intro-card {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .conferences {
+      padding: 4rem 1.5rem;
+    }
+
+    .section-title-white {
+      font-size: 2rem;
+    }
+
+    .intro-card {
+      padding: 2rem;
+    }
+
+    .intro-text h3 {
+      font-size: 1.4rem;
+    }
+
+    .intro-text p {
+      font-size: 1rem;
+    }
+
+    .memberships {
+      padding: 2rem;
+    }
+  }
+</style>

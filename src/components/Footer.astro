@@ -1,0 +1,210 @@
+---
+
+---
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-main">
+      <div class="footer-about">
+        <h3>lek. Damian Bartkiewicz</h3>
+        <p>
+          Specjalista Ortopedii i Traumatologii Narządu Ruchu<br />
+          Szef Sztabu Medycznego KKS Lech Poznań<br />
+          Licencjonowany Lekarz PZPN
+        </p>
+        <div class="footer-credentials">
+          <span>Nr PWZ: 2784754</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Szybkie linki</h4>
+        <ul>
+          <li><a href="#o-mnie">O mnie</a></li>
+          <li><a href="#lech">Lech Poznań</a></li>
+          <li><a href="#pzpn">PZPN</a></li>
+          <li><a href="#medycyna-sportowa">Medycyna Sportowa</a></li>
+          <li><a href="#zabiegi">Zabiegi</a></li>
+          <li><a href="#konferencje">Rozwój</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Kontakt</h4>
+        <ul>
+          <li>
+            <a
+              href="https://www.znanylekarz.pl/damian-bartkiewicz/ortopeda/dabrowa2"
+              target="_blank"
+            >
+              ZnanyLekarz - Umów wizytę
+            </a>
+          </li>
+          <li>Poznań, Wielkopolska</li>
+        </ul>
+      </div>
+
+      <div class="footer-specializations">
+        <h4>Specjalizacje</h4>
+        <ul>
+          <li>Ortopedia sportowa</li>
+          <li>Artroskopia</li>
+          <li>Chirurgia ręki i barku</li>
+          <li>Medycyna regeneracyjna</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 lek. Damian Bartkiewicz. Wszystkie prawa zastrzeżone.</p>
+      <div class="footer-badges">
+        <span class="badge">🏆 Lech Poznań</span>
+        <span class="badge">⚽ PZPN</span>
+        <span class="badge">⭐ 252 opinie</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: linear-gradient(
+      135deg,
+      var(--lech-dark-blue),
+      var(--lech-blue)
+    );
+    color: white;
+    padding: 4rem 2rem 2rem;
+  }
+
+  .footer-content {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .footer-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .footer-about h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--lech-gold);
+    margin-bottom: 1rem;
+  }
+
+  .footer-about p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 1rem;
+  }
+
+  .footer-credentials {
+    margin-top: 1rem;
+  }
+
+  .footer-credentials span {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .footer-links h4,
+  .footer-contact h4,
+  .footer-specializations h4 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--lech-gold);
+    margin-bottom: 1rem;
+  }
+
+  .footer-links ul,
+  .footer-contact ul,
+  .footer-specializations ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .footer-links a,
+  .footer-contact a {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+  }
+
+  .footer-links a:hover,
+  .footer-contact a:hover {
+    color: var(--lech-gold);
+  }
+
+  .footer-contact li,
+  .footer-specializations li {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  .footer-bottom p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+  }
+
+  .footer-badges {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .footer-badges .badge {
+    padding: 0.5rem 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  @media (max-width: 1024px) {
+    .footer-main {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .footer {
+      padding: 3rem 1.5rem 1.5rem;
+    }
+
+    .footer-main {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .footer-badges {
+      justify-content: center;
+    }
+  }
+</style>

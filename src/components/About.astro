@@ -1,0 +1,283 @@
+---
+
+---
+
+<section class="about" id="o-mnie">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Kim jestem</span>
+      <h2 class="section-title">O mnie</h2>
+    </div>
+
+    <div class="about-content">
+      <div class="about-text">
+        <p class="intro">
+          Witajcie, nazywam się <strong>Damian Bartkiewicz</strong>, jestem
+          lekarzem specjalistą ortopedii i traumatologii narządu ruchu.
+        </p>
+
+        <p>
+          Do moich szczególnych zainteresowań należy <strong
+            >leczenie artroskopowe stawu kolanowego, barkowego, skokowego</strong
+          > oraz <strong>medycyna regeneracyjna</strong>. W swojej praktyce
+          nieodzownie wykorzystuję badanie ultrasonograficzne, które pomaga mi
+          postawić właściwe diagnozy i optymalizować proces leczenia.
+        </p>
+
+        <p>
+          Doświadczenie zawodowe zdobywałem na licznych konferencjach oraz
+          stażach krajowych i zagranicznych. Przez 5 lat odbywałem staż w
+          Szpitalu Rehasport Clinic w Poznaniu.
+        </p>
+
+        <div class="specializations">
+          <h3>Moje specjalizacje</h3>
+          <div class="spec-grid">
+            <div class="spec-item">
+              <div class="spec-icon">🦴</div>
+              <div class="spec-content">
+                <h4>Ortopedia Sportowa</h4>
+                <p>Leczenie kontuzji sportowych i schorzeń narządu ruchu</p>
+              </div>
+            </div>
+
+            <div class="spec-item">
+              <div class="spec-icon">💉</div>
+              <div class="spec-content">
+                <h4>Medycyna Regeneracyjna</h4>
+                <p>Nowoczesne metody biologicznego leczenia</p>
+              </div>
+            </div>
+
+            <div class="spec-item">
+              <div class="spec-icon">🔬</div>
+              <div class="spec-content">
+                <h4>Artroskopia</h4>
+                <p>Małoinwazyjne zabiegi stawowe</p>
+              </div>
+            </div>
+
+            <div class="spec-item">
+              <div class="spec-icon">🩺</div>
+              <div class="spec-content">
+                <h4>USG Narządu Ruchu</h4>
+                <p>Precyzyjna diagnostyka ultrasonograficzna</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="stat-number">5+</div>
+          <div class="stat-label">Lat doświadczenia<br />w Lech Poznań</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number">100+</div>
+          <div class="stat-label">Zawodników<br />pod opieką</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number">252</div>
+          <div class="stat-label">Pozytywnych opinii<br />pacjentów</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about {
+    padding: 6rem 2rem;
+    background: var(--bg-secondary);
+    transition: background-color 0.3s ease;
+  }
+
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+
+  .section-label {
+    display: inline-block;
+    color: var(--lech-blue);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  .about-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .about-text {
+    background: var(--bg-primary);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px var(--shadow-color);
+    transition: all 0.3s ease;
+  }
+
+  .about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+    transition: color 0.3s ease;
+  }
+
+  .intro {
+    font-size: 1.25rem !important;
+    color: var(--text-primary) !important;
+  }
+
+  .specializations {
+    margin-top: 3rem;
+  }
+
+  .specializations h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--lech-blue);
+    margin-bottom: 1.5rem;
+  }
+
+  .spec-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .spec-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: var(--bg-secondary);
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border: 1px solid var(--border-color);
+  }
+
+  .spec-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px var(--shadow-color);
+    border-color: var(--gold-accent);
+  }
+
+  .spec-icon {
+    font-size: 2.5rem;
+    flex-shrink: 0;
+  }
+
+  .spec-content h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.3rem;
+    transition: color 0.3s ease;
+  }
+
+  .spec-content p {
+    font-size: 0.95rem !important;
+    margin-bottom: 0 !important;
+  }
+
+  .about-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .stat-card {
+    background: var(--bg-primary);
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px var(--shadow-color);
+    transition: all 0.3s ease;
+    border: 2px solid var(--border-color);
+  }
+
+  .stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px var(--shadow-color);
+    border-color: var(--gold-accent);
+  }
+
+  .stat-number {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--lech-blue);
+    margin-bottom: 0.5rem;
+  }
+
+  .stat-label {
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  @media (max-width: 1024px) {
+    .about-content {
+      grid-template-columns: 1fr;
+    }
+
+    .about-stats {
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+
+    .stat-card {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .spec-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .about {
+      padding: 4rem 1.5rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+    }
+
+    .about-text {
+      padding: 2rem;
+    }
+
+    .about-text p,
+    .intro {
+      font-size: 1rem !important;
+    }
+
+    .about-stats {
+      flex-direction: column;
+    }
+  }
+</style>

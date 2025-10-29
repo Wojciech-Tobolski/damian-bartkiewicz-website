@@ -1,0 +1,731 @@
+---
+
+---
+
+<section class="contact" id="kontakt">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Umów wizytę</span>
+      <h2 class="section-title">Kontakt</h2>
+      <p class="section-description">
+        Zachęcam do kontaktu – umawiania wizyt oraz konsultacji online.<br />
+        Szczególnie w sprawach trudnych, skomplikowanych przypadkach.
+      </p>
+    </div>
+
+    <!-- Górna sekcja: Umów wizytę + Usługi obok siebie -->
+    <div class="contact-top">
+      <div class="cta-card znany-lekarz">
+        <img
+          src="/images/logos/znany-lekarz-logo.png"
+          alt="ZnanyLekarz"
+          class="znany-lekarz-logo"
+        />
+        <h3>Umów wizytę online</h3>
+        <p>Najszybszy sposób na rezerwację terminu to portal ZnanyLekarz</p>
+        <a
+          href="https://www.znanylekarz.pl/damian-bartkiewicz/ortopeda/dabrowa2"
+          target="_blank"
+          class="btn-cta btn-znany-lekarz"
+        >
+          <span>Umów wizytę przez ZnanyLekarz</span>
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+
+      <div class="services-available">
+        <h3>Dostępne usługi</h3>
+        <div class="services-list">
+          <div class="service-item">
+            <span class="service-icon">🏥</span>
+            <span>Konsultacje stacjonarne</span>
+          </div>
+          <div class="service-item">
+            <span class="service-icon">💻</span>
+            <span>Teleporady online</span>
+          </div>
+          <div class="service-item">
+            <span class="service-icon">📋</span>
+            <span>Badania medycyny sportowej</span>
+          </div>
+          <div class="service-item">
+            <span class="service-icon">💉</span>
+            <span>Zabiegi operacyjne</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dolna sekcja: Lokalizacje + Mapa obok siebie -->
+    <div class="locations-section">
+      <h3 class="locations-title">Lokalizacje przyjęć (6 gabinetów)</h3>
+      <p class="locations-subtitle">
+        Kliknij lokalizację aby podświetlić na mapie i otworzyć w Google Maps
+      </p>
+
+      <div class="locations-with-map">
+        <div class="location-list">
+          <div class="location-card featured active" data-location="0">
+            <div class="location-icon">📍</div>
+            <div class="location-info">
+              <h4>Centrum Medyczne NeuroTeam</h4>
+              <p>ul. Św. Wawrzyńca 3B/U1, Poznań</p>
+              <span class="location-badge">Główna</span>
+            </div>
+            <div class="location-arrow">→</div>
+          </div>
+
+          <div class="location-card" data-location="1">
+            <div class="location-icon">📍</div>
+            <div class="location-info">
+              <h4>Centrum Medyczne Sprawni</h4>
+              <p>ul. Morawskiego 2a, Poznań</p>
+            </div>
+            <div class="location-arrow">→</div>
+          </div>
+
+          <div class="location-card" data-location="2">
+            <div class="location-icon">📍</div>
+            <div class="location-info">
+              <h4>Medeor Clinic</h4>
+              <p>ul. Morasko 24, Poznań</p>
+            </div>
+            <div class="location-arrow">→</div>
+          </div>
+
+          <div class="location-card" data-location="3">
+            <div class="location-icon">📍</div>
+            <div class="location-info">
+              <h4>Pozmedica Nowoczesna Klinika</h4>
+              <p>ul. Naramowicka 219 A/1, Poznań</p>
+            </div>
+            <div class="location-arrow">→</div>
+          </div>
+
+          <div class="location-card" data-location="4">
+            <div class="location-icon">📍</div>
+            <div class="location-info">
+              <h4>Guardian Clinic</h4>
+              <p>ul. Świętojańska 20h, Konin</p>
+            </div>
+            <div class="location-arrow">→</div>
+          </div>
+
+          <div class="location-card" data-location="5">
+            <div class="location-icon">📍</div>
+            <div class="location-info">
+              <h4>Centrum Medyczne MedHeart</h4>
+              <p>ul. Poznańska 81, Kórnik</p>
+            </div>
+            <div class="location-arrow">→</div>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <div id="map" class="google-map"></div>
+          <p class="map-note">
+            Wybrana lokalizacja jest podświetlona na zielono
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="partners">
+      <h3>Partnerzy</h3>
+      <div class="partners-list">
+        <div class="partner-item">Centrum Medyczne Sprawni</div>
+        <div class="partner-item">Dobry Sklep Medyczny</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact {
+    padding: 6rem 2rem;
+    background: var(--bg-secondary);
+    transition: background-color 0.3s ease;
+  }
+
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+
+  .section-label {
+    display: inline-block;
+    color: var(--lech-blue);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  .section-description {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto;
+    transition: color 0.3s ease;
+  }
+
+  /* Górna sekcja - CTA + Usługi */
+  .contact-top {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+  }
+
+  .cta-card {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    padding: 3rem;
+    border-radius: 25px;
+    text-align: center;
+    border: 3px solid var(--gold-accent);
+    box-shadow: 0 10px 30px var(--shadow-color);
+  }
+
+  .cta-card.znany-lekarz {
+    background: linear-gradient(
+      135deg,
+      var(--znany-lekarz-green),
+      var(--znany-lekarz-green-dark)
+    );
+    color: white;
+    border-color: white;
+  }
+
+  .znany-lekarz-logo {
+    width: 120px;
+    height: auto;
+    margin: 0 auto 1.5rem;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  }
+
+  .cta-card h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: white;
+  }
+
+  .cta-card p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 2rem;
+  }
+
+  .btn-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1.2rem 2.5rem;
+    background: white;
+    color: var(--lech-blue);
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .btn-cta.btn-znany-lekarz {
+    background: white;
+    color: var(--znany-lekarz-green);
+  }
+
+  .btn-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+
+  .btn-cta.btn-znany-lekarz:hover {
+    background: #f0f9ff;
+  }
+
+  .services-available {
+    background: var(--bg-primary);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px var(--shadow-color);
+    transition: all 0.3s ease;
+    border: 2px solid var(--border-color);
+  }
+
+  .services-available h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    transition: color 0.3s ease;
+  }
+
+  .services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .service-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--bg-secondary);
+    border-radius: 12px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    color: var(--text-primary);
+  }
+
+  .service-icon {
+    font-size: 1.8rem;
+  }
+
+  /* Dolna sekcja - Lokalizacje + Mapa */
+  .locations-section {
+    margin-bottom: 4rem;
+  }
+
+  .locations-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    text-align: center;
+    margin-bottom: 0.5rem;
+    transition: color 0.3s ease;
+  }
+
+  .locations-subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    text-align: center;
+    margin-bottom: 3rem;
+    transition: color 0.3s ease;
+  }
+
+  .locations-with-map {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+  }
+
+  .location-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .location-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: var(--bg-primary);
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border: 2px solid var(--border-color);
+    cursor: pointer;
+    position: relative;
+  }
+
+  .location-card:hover {
+    transform: translateX(10px);
+    box-shadow: 0 8px 25px var(--shadow-color);
+    border-color: var(--gold-accent);
+  }
+
+  .location-card.active {
+    background: linear-gradient(135deg, rgba(0, 201, 167, 0.1), transparent);
+    border-color: var(--znany-lekarz-green);
+    border-width: 3px;
+    box-shadow: 0 10px 30px rgba(0, 201, 167, 0.3);
+  }
+
+  .location-card.featured {
+    border-color: var(--znany-lekarz-green);
+  }
+
+  .location-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+  }
+
+  .location-card.active .location-icon {
+    transform: scale(1.2);
+  }
+
+  .location-info {
+    flex: 1;
+  }
+
+  .location-info h4 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.3rem;
+    transition: all 0.3s ease;
+  }
+
+  .location-card.active .location-info h4 {
+    color: var(--znany-lekarz-green);
+  }
+
+  .location-info p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
+  }
+
+  .location-badge {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.3rem 0.8rem;
+    background: var(--znany-lekarz-green);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 12px;
+    text-transform: uppercase;
+  }
+
+  .location-arrow {
+    font-size: 1.5rem;
+    color: var(--gold-accent);
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+
+  .location-card:hover .location-arrow,
+  .location-card.active .location-arrow {
+    opacity: 1;
+    transform: translateX(5px);
+  }
+
+  .map-wrapper {
+    position: sticky;
+    top: 100px;
+  }
+
+  .google-map {
+    width: 100%;
+    height: 550px;
+    background: var(--bg-primary);
+    border-radius: 20px;
+    border: 3px solid var(--gold-accent);
+    box-shadow: 0 10px 40px var(--shadow-color);
+  }
+
+  .map-note {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    text-align: center;
+    margin-top: 1rem;
+    font-style: italic;
+    transition: color 0.3s ease;
+  }
+
+  .map-note strong {
+    color: var(--znany-lekarz-green);
+  }
+
+  /* Partnerzy */
+  .partners {
+    background: var(--bg-primary);
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px var(--shadow-color);
+    transition: all 0.3s ease;
+  }
+
+  .partners h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    transition: color 0.3s ease;
+  }
+
+  .partners-list {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .partner-item {
+    padding: 1rem 2rem;
+    background: var(--bg-secondary);
+    border-radius: 12px;
+    font-weight: 600;
+    color: var(--lech-blue);
+    border: 2px solid var(--border-color);
+    transition: all 0.3s ease;
+  }
+
+  .partner-item:hover {
+    border-color: var(--gold-accent);
+    transform: translateY(-3px);
+  }
+
+  @media (max-width: 1024px) {
+    .contact-top {
+      grid-template-columns: 1fr;
+    }
+
+    .locations-with-map {
+      grid-template-columns: 1fr;
+    }
+
+    .map-wrapper {
+      position: static;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .contact {
+      padding: 4rem 1.5rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+    }
+
+    .section-description {
+      font-size: 1rem;
+    }
+
+    .cta-card {
+      padding: 2rem;
+    }
+
+    .cta-card h3 {
+      font-size: 1.4rem;
+    }
+
+    .btn-cta {
+      font-size: 1rem;
+      padding: 1rem 2rem;
+    }
+
+    .google-map {
+      height: 350px;
+    }
+
+    .partners-list {
+      flex-direction: column;
+      gap: 1rem;
+    }
+  }
+</style>
+
+<script
+  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBFw0Qcatfsnxg16nGeDSLpZdGpYHuHCto"
+></script>
+
+<script>
+  const locations = [
+    {
+      name: "Centrum Medyczne NeuroTeam",
+      address: "ul. Św. Wawrzyńca 3B/U1, Poznań",
+      position: { lat: 52.4082, lng: 16.9335 },
+      featured: true,
+    },
+    {
+      name: "Centrum Medyczne Sprawni",
+      address: "ul. Morawskiego 2a, Poznań",
+      position: { lat: 52.4006, lng: 16.8897 },
+      featured: false,
+    },
+    {
+      name: "Medeor Clinic",
+      address: "ul. Morasko 24, Poznań",
+      position: { lat: 52.4656, lng: 16.8932 },
+      featured: false,
+    },
+    {
+      name: "Pozmedica Nowoczesna Klinika",
+      address: "ul. Naramowicka 219 A/1, Poznań",
+      position: { lat: 52.4456, lng: 16.8563 },
+      featured: false,
+    },
+    {
+      name: "Guardian Clinic",
+      address: "ul. Świętojańska 20h, Konin",
+      position: { lat: 52.2231, lng: 18.2519 },
+      featured: false,
+    },
+    {
+      name: "Centrum Medyczne MedHeart",
+      address: "ul. Poznańska 81, Kórnik",
+      position: { lat: 52.2447, lng: 17.0893 },
+      featured: false,
+    },
+  ];
+
+  let map;
+  let markers = [];
+  let infoWindows = [];
+  let selectedIndex = 0;
+
+  function initMap() {
+    const mapElement = document.getElementById("map");
+    if (!mapElement) return;
+
+    // Centrum mapy - Poznań
+    const mapCenter = { lat: 52.4064, lng: 16.9252 };
+
+    map = new google.maps.Map(mapElement, {
+      zoom: 11,
+      center: mapCenter,
+      styles: [
+        {
+          featureType: "poi",
+          elementType: "labels",
+          stylers: [{ visibility: "off" }],
+        },
+      ],
+      mapTypeControl: true,
+      streetViewControl: false,
+      fullscreenControl: true,
+    });
+
+    // Dodaj markery
+    locations.forEach((location, index) => {
+      const marker = new google.maps.Marker({
+        position: location.position,
+        map: map,
+        title: location.name,
+        icon: getMarkerIcon(index, false),
+      });
+
+      const infoWindow = new google.maps.InfoWindow({
+        content: `
+          <div style="padding: 12px; font-family: 'Montserrat', sans-serif;">
+            <h3 style="margin: 0 0 8px 0; color: ${location.featured ? "#00c9a7" : "#005cab"}; font-size: 16px; font-weight: 700;">
+              ${location.name}
+            </h3>
+            <p style="margin: 0 0 12px 0; color: #666; font-size: 14px;">
+              ${location.address}
+            </p>
+            <a 
+              href="https://www.znanylekarz.pl/damian-bartkiewicz/ortopeda/dabrowa2" 
+              target="_blank"
+              style="display: inline-block; background: #00c9a7; color: white; padding: 8px 16px; border-radius: 20px; text-decoration: none; font-weight: 600; font-size: 13px;"
+            >
+              Umów wizytę
+            </a>
+          </div>
+        `,
+      });
+
+      marker.addListener("click", () => {
+        selectLocation(index);
+      });
+
+      markers.push(marker);
+      infoWindows.push(infoWindow);
+    });
+
+    // Podświetl pierwszą lokalizację
+    selectLocation(0);
+  }
+
+  function getMarkerIcon(index, isActive) {
+    if (isActive) {
+      return {
+        path: google.maps.SymbolPath.CIRCLE,
+        scale: 14,
+        fillColor: "#00c9a7",
+        fillOpacity: 1,
+        strokeWeight: 4,
+        strokeColor: "#d4af37",
+      };
+    }
+
+    return {
+      path: google.maps.SymbolPath.CIRCLE,
+      scale: 10,
+      fillColor: index === 0 ? "#00c9a7" : "#005cab",
+      fillOpacity: 0.8,
+      strokeWeight: 2,
+      strokeColor: "#d4af37",
+    };
+  }
+
+  function selectLocation(index) {
+    selectedIndex = index;
+
+    // Zamknij wszystkie info windows
+    infoWindows.forEach((iw) => iw.close());
+
+    // Zaktualizuj wszystkie markery
+    markers.forEach((marker, i) => {
+      marker.setIcon(getMarkerIcon(i, i === index));
+    });
+
+    // Otwórz info window dla wybranego
+    infoWindows[index].open(map, markers[index]);
+
+    // Wycentruj mapę na wybranej lokalizacji
+    map.panTo(locations[index].position);
+    map.setZoom(14);
+
+    // Zaktualizuj karty lokalizacji
+    document.querySelectorAll(".location-card").forEach((card, i) => {
+      if (i === index) {
+        card.classList.add("active");
+      } else {
+        card.classList.remove("active");
+      }
+    });
+  }
+
+  // Obsługa kliknięć na karty lokalizacji
+  document.querySelectorAll(".location-card").forEach((card) => {
+    card.addEventListener("click", () => {
+      const locationIndex = parseInt(card.getAttribute("data-location"));
+      selectLocation(locationIndex);
+    });
+  });
+
+  // Initialize map when page loads
+  if (typeof google !== "undefined") {
+    google.maps.event.addDomListener(window, "load", initMap);
+  } else {
+    window.addEventListener("load", initMap);
+  }
+</script>

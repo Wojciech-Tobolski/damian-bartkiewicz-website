@@ -1,0 +1,463 @@
+---
+
+---
+
+<section class="hero" id="hero">
+  <div class="hero-background">
+    <div class="blue-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1 class="hero-title">
+        <span class="greeting">lek.</span>
+        <span class="name">Damian Bartkiewicz</span>
+      </h1>
+      <p class="hero-subtitle">
+        Specjalista Ortopedii i Traumatologii Narządu Ruchu
+      </p>
+      <p class="hero-description">
+        Szef Sztabu Medycznego KKS Lech Poznań<br />
+        Licencjonowany Lekarz PZPN | Medycyna Sportowa
+      </p>
+
+      <div class="hero-badges">
+        <div class="badge">
+          <div class="badge-logo-wrapper">
+            <img
+              src="/images/logos/Lech_Poznań_logo.png"
+              alt="Lech Poznań"
+              class="badge-logo"
+            />
+          </div>
+          <span>Lech Poznań</span>
+        </div>
+        <div class="badge">
+          <div class="badge-logo-wrapper">
+            <img
+              src="/images/logos/PZPN-logo.png"
+              alt="PZPN"
+              class="badge-logo"
+            />
+          </div>
+          <span>PZPN</span>
+        </div>
+        <div class="badge">
+          <span class="badge-icon">🏥</span>
+          <span>Medycyna Sportowa</span>
+        </div>
+      </div>
+
+      <div class="hero-cta">
+        <a
+          href="https://www.znanylekarz.pl/damian-bartkiewicz/ortopeda/dabrowa2"
+          target="_blank"
+          class="btn-large btn-znany-lekarz"
+        >
+          <img
+            src="/images/logos/znany-lekarz-logo.png"
+            alt="ZnanyLekarz"
+            class="btn-logo"
+          />
+          <span>Umów wizytę</span>
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+        <a href="#kontakt" class="btn-large btn-secondary">
+          <span>Skontaktuj się</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="image-container">
+        <img
+          src="/images/profile/profile.jpg"
+          alt="lek. Damian Bartkiewicz"
+          class="profile-image"
+        />
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="mouse">
+      <div class="wheel"></div>
+    </div>
+    <span>Przewiń w dół</span>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 2rem 3rem;
+    overflow: hidden;
+    background: var(--bg-primary);
+    transition: background-color 0.3s ease;
+  }
+
+  .hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+  }
+
+  .blue-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      135deg,
+      var(--lech-blue) 0%,
+      var(--gold-accent) 100%
+    );
+    opacity: 0.08;
+  }
+
+  .hero-background::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(
+      circle,
+      rgba(0, 92, 171, 0.1) 0%,
+      transparent 70%
+    );
+    border-radius: 50%;
+  }
+
+  .hero-content {
+    max-width: 1400px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .hero-text {
+    animation: fadeInUp 0.8s ease-out;
+  }
+
+  .greeting {
+    display: block;
+    font-size: 1.5rem;
+    color: var(--lech-blue);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .name {
+    display: block;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  .hero-subtitle {
+    font-size: 1.5rem;
+    color: var(--lech-blue);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  .hero-description {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    transition: color 0.3s ease;
+  }
+
+  .hero-badges {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.2rem;
+    background: var(--bg-secondary);
+    border: 2px solid var(--gold-accent);
+    border-radius: 30px;
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+
+  .badge:hover {
+    background: var(--gold-accent);
+    color: var(--bg-primary);
+    transform: translateY(-2px);
+  }
+
+  .badge-icon {
+    font-size: 1.2rem;
+  }
+
+  .badge-logo-wrapper {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 8px;
+    padding: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  .badge-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  [data-theme="dark"] .badge-logo-wrapper {
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-large {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .btn-znany-lekarz {
+    background: var(--znany-lekarz-green);
+    color: white;
+  }
+
+  .btn-znany-lekarz:hover {
+    background: var(--znany-lekarz-green-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 201, 167, 0.4);
+  }
+
+  .btn-logo {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    background: white;
+    border-radius: 4px;
+    padding: 2px;
+  }
+
+  .btn-secondary {
+    background: var(--bg-secondary);
+    color: var(--gold-accent);
+    border: 2px solid var(--gold-accent);
+  }
+
+  .btn-secondary:hover {
+    background: var(--gold-accent);
+    color: var(--bg-primary);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+  }
+
+  .hero-image {
+    animation: fadeInRight 0.8s ease-out 0.2s both;
+  }
+
+  .image-container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .profile-image {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(0, 92, 171, 0.3);
+    border: 4px solid var(--gold-accent);
+  }
+
+  [data-theme="dark"] .profile-image {
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  }
+
+  .scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-gray);
+    font-size: 0.85rem;
+    animation: bounce 2s infinite;
+  }
+
+  .mouse {
+    width: 25px;
+    height: 40px;
+    border: 2px solid var(--lech-blue);
+    border-radius: 15px;
+    position: relative;
+  }
+
+  .wheel {
+    width: 3px;
+    height: 8px;
+    background: var(--lech-blue);
+    border-radius: 2px;
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: scroll 1.5s infinite;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInRight {
+    from {
+      opacity: 0;
+      transform: translateX(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes bounce {
+    0%,
+    100% {
+      transform: translateX(-50%) translateY(0);
+    }
+    50% {
+      transform: translateX(-50%) translateY(-10px);
+    }
+  }
+
+  @keyframes scroll {
+    0% {
+      opacity: 1;
+      top: 8px;
+    }
+    100% {
+      opacity: 0;
+      top: 22px;
+    }
+  }
+
+  @keyframes shine {
+    0% {
+      transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    }
+    100% {
+      transform: translateX(100%) translateY(100%) rotate(45deg);
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .hero-content {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    .name {
+      font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+    }
+
+    .image-container {
+      max-width: 350px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .hero {
+      padding: 5rem 1.5rem 2rem;
+    }
+
+    .name {
+      font-size: 2rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+    }
+
+    .hero-description {
+      font-size: 1rem;
+    }
+
+    .btn-large {
+      font-size: 1rem;
+      padding: 0.9rem 1.5rem;
+    }
+
+    .hero-cta {
+      flex-direction: column;
+    }
+
+    .btn-large {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>

@@ -1,0 +1,237 @@
+---
+
+---
+
+<section class="sports-medicine" id="medycyna-sportowa">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Specjalizacja</span>
+      <h2 class="section-title">Medycyna Sportowa</h2>
+    </div>
+
+    <div class="sports-content">
+      <div class="intro-text">
+        <p class="lead">
+          Doświadczenie zdobyte w opiece nad piłkarkami i piłkarzami staram się
+          wykorzystać podczas konsultacji pacjentów <strong
+            >amatorsko i wyczynowo uprawiających sport</strong
+          >.
+        </p>
+
+        <div class="certification">
+          <div class="cert-icon">📋</div>
+          <div class="cert-text">
+            <h3>Certyfikowany lekarz</h3>
+            <p>
+              Posiadam uprawnienia upoważniające do <strong
+                >orzekania do 23 roku życia</strong
+              > zgodnie z wymogami Polskiego Towarzystwa Medycyny Sportowej.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🏃</div>
+          <h3>Badania sportowe</h3>
+          <p>
+            Kompleksowe badania dopuszczające do uprawiania sportu wyczynowego
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💪</div>
+          <h3>Kontuzje sportowe</h3>
+          <p>
+            Diagnoza i leczenie urazów powstałych podczas aktywności sportowej
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🎯</div>
+          <h3>Rehabilitacja</h3>
+          <p>Planowanie i nadzór nad procesem powrotu do sportu</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🩺</div>
+          <h3>Profilaktyka</h3>
+          <p>Zapobieganie kontuzjom i optymalizacja wydolności</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💉</div>
+          <h3>Terapie biologiczne</h3>
+          <p>PRP, osocze bogatopłytkowe, medycyna regeneracyjna</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">📊</div>
+          <h3>Konsultacje</h3>
+          <p>Porady online i stacjonarne dla sportowców</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .sports-medicine {
+    padding: 6rem 2rem;
+    background: var(--bg-secondary);
+    transition: background-color 0.3s ease;
+  }
+
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+
+  .section-label {
+    display: inline-block;
+    color: var(--accent-green);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  .sports-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+  }
+
+  .intro-text {
+    background: var(--bg-primary);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px var(--shadow-color);
+    transition: all 0.3s ease;
+  }
+
+  .lead {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    margin-bottom: 2.5rem;
+    transition: color 0.3s ease;
+  }
+
+  .certification {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, var(--accent-green), #059669);
+    border-radius: 15px;
+    color: white;
+  }
+
+  .cert-icon {
+    font-size: 3.5rem;
+    flex-shrink: 0;
+  }
+
+  .cert-text h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  .cert-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+
+  .service-card {
+    background: var(--bg-primary);
+    padding: 2.5rem;
+    border-radius: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px var(--shadow-color);
+    border: 2px solid var(--border-color);
+  }
+
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px var(--shadow-color);
+    border-color: var(--accent-green);
+  }
+
+  .service-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    display: block;
+  }
+
+  .service-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+  }
+
+  .service-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
+  }
+
+  @media (max-width: 1024px) {
+    .services-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .certification {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .sports-medicine {
+      padding: 4rem 1.5rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+    }
+
+    .intro-text {
+      padding: 2rem;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+    }
+
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

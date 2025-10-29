@@ -1,0 +1,363 @@
+---
+
+---
+
+<section class="lech-section" id="lech">
+  <div class="lech-bg">
+    <div class="blue-pattern"></div>
+  </div>
+
+  <div class="container">
+    <div class="section-header-white">
+      <div class="section-logo-container">
+        <img
+          src="/images/logos/Lech_Poznań_logo.png"
+          alt="KKS Lech Poznań"
+          class="section-logo"
+        />
+      </div>
+      <span class="section-label-white">Kariera</span>
+      <h2 class="section-title-white">KKS Lech Poznań</h2>
+    </div>
+
+    <div class="lech-content">
+      <div class="lech-text">
+        <p class="lead">
+          Od <strong>2019 roku</strong> jestem zatrudniony w KKS Lech Poznań. Razem
+          z Klubem uczestniczyłem we wszystkich możliwych rozgrywkach piłkarskich.
+        </p>
+
+        <div class="achievements">
+          <h3>Rozgrywki, w których uczestniczyłem</h3>
+          <div class="competition-grid">
+            <div class="competition-item">
+              <span class="trophy">🏆</span>
+              <span>Liga Mistrzów</span>
+            </div>
+            <div class="competition-item">
+              <span class="trophy">⚽</span>
+              <span>Liga Europy</span>
+            </div>
+            <div class="competition-item">
+              <span class="trophy">🌟</span>
+              <span>Liga Konferencji</span>
+            </div>
+            <div class="competition-item">
+              <span class="trophy">🎯</span>
+              <span>Młodzieżowa Liga Mistrzów</span>
+            </div>
+            <div class="competition-item">
+              <span class="trophy">🏅</span>
+              <span>Puchar Polski</span>
+            </div>
+            <div class="competition-item">
+              <span class="trophy">🥇</span>
+              <span>Superpuchar Polski</span>
+            </div>
+            <div class="competition-item">
+              <span class="trophy">⚡</span>
+              <span>Ekstraklasa</span>
+            </div>
+            <div class="competition-item">
+              <span class="trophy">📊</span>
+              <span>II i III Liga</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="current-role">
+          <div class="role-icon">👨‍⚕️</div>
+          <div class="role-content">
+            <h3>Obecna funkcja</h3>
+            <p>
+              Od <strong>2023 roku</strong> jestem <strong
+                >Szefem Sztabu Medycznego Lecha Poznań</strong
+              > i opiekuję się zespołami <strong>U15, U17, U19</strong> oraz <strong
+                >zespołem rezerw</strong
+              > Lecha Poznań.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lech-gallery-preview">
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="/images/lech/lech-1.jpg" alt="Lech Poznań" />
+          </div>
+          <div class="gallery-item">
+            <img src="/images/lech/lech-2.jpg" alt="Lech Poznań" />
+          </div>
+          <div class="gallery-item">
+            <img src="/images/lech/lech-3.jpg" alt="Lech Poznań" />
+          </div>
+          <div class="gallery-item">
+            <img src="/images/lech/lech-4.jpg" alt="Lech Poznań" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .lech-section {
+    position: relative;
+    padding: 6rem 2rem;
+    background: var(--lech-blue);
+    color: white;
+    overflow: hidden;
+  }
+
+  .lech-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    opacity: 0.1;
+  }
+
+  .blue-pattern {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 35px,
+      rgba(255, 255, 255, 0.03) 35px,
+      rgba(255, 255, 255, 0.03) 70px
+    );
+  }
+
+  .blue-pattern::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.05) 0%,
+      transparent 70%
+    );
+    border-radius: 50%;
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .section-header-white {
+    text-align: center;
+    margin-bottom: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .section-logo-container {
+    width: 140px;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 20px;
+    padding: 15px;
+    animation: float 3s ease-in-out infinite;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    border: 3px solid var(--lech-gold);
+  }
+
+  .section-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  .section-label-white {
+    display: inline-block;
+    color: var(--lech-gold);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title-white {
+    font-size: 3rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 1rem;
+  }
+
+  .lech-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .lech-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  .lead {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .achievements h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--lech-gold);
+    margin-bottom: 1.5rem;
+  }
+
+  .competition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .competition-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+
+  .competition-item:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(5px);
+  }
+
+  .trophy {
+    font-size: 1.5rem;
+  }
+
+  .current-role {
+    display: flex;
+    gap: 1.5rem;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 2px solid var(--lech-gold);
+  }
+
+  .role-icon {
+    font-size: 3rem;
+    flex-shrink: 0;
+  }
+
+  .role-content h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--lech-gold);
+    margin-bottom: 0.8rem;
+  }
+
+  .role-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .lech-gallery-preview {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .gallery-item {
+    position: relative;
+    aspect-ratio: 16/10;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid var(--lech-gold);
+    transition: all 0.3s ease;
+  }
+
+  .gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .gallery-item:hover img {
+    transform: scale(1.1);
+  }
+
+  @media (max-width: 1024px) {
+    .lech-content {
+      grid-template-columns: 1fr;
+    }
+
+    .competition-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .lech-section {
+      padding: 4rem 1.5rem;
+    }
+
+    .section-title-white {
+      font-size: 2rem;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+    }
+
+    .current-role {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+</style>

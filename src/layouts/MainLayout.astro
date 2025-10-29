@@ -1,0 +1,141 @@
+---
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="keywords"
+      content="ortopeda, traumatologia, medycyna sportowa, Lech Poznań, Poznań, chirurgia ręki, artroskopia, lekarz sportowy, PZPN"
+    />
+    <meta name="author" content="lek. Damian Bartkiewicz" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+
+    <title>{title}</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    /* Kolory bazowe */
+    --lech-blue: #005cab;
+    --lech-dark-blue: #003d7a;
+    --lech-gold: #d4af37;
+    --lech-gold-light: #f0d77e;
+    --white: #ffffff;
+    --light-gray: #f5f5f5;
+    --text-dark: #1a1a1a;
+    --text-gray: #666666;
+    --accent-green: #10b981;
+    --znany-lekarz-green: #00c9a7;
+    --znany-lekarz-green-dark: #00a88a;
+
+    /* Jasny motyw (domyślny) */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f5f5f5;
+    --bg-accent: #005cab;
+    --text-primary: #1a1a1a;
+    --text-secondary: #666666;
+    --text-on-accent: #ffffff;
+    --border-color: rgba(0, 92, 171, 0.2);
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --gold-accent: #d4af37;
+  }
+
+  [data-theme="dark"] {
+    /* Ciemny motyw - granatowy */
+    --bg-primary: #0a1628;
+    --bg-secondary: #132642;
+    --bg-accent: #1e3a5f;
+    --text-primary: #e8f0fe;
+    --text-secondary: #a8c5e6;
+    --text-on-accent: #ffffff;
+    --border-color: rgba(212, 175, 55, 0.3);
+    --shadow-color: rgba(0, 0, 0, 0.5);
+    --gold-accent: #f0d77e;
+
+    /* Nadpisanie bazowych kolorów dla lepszej czytelności */
+    --lech-blue: #2196f3;
+    --lech-dark-blue: #1565c0;
+    --light-gray: #1e3a5f;
+    --text-dark: #e8f0fe;
+    --text-gray: #a8c5e6;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family:
+      "Montserrat",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+  }
+
+  body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease;
+  }
+
+  /* Smooth Scrolling */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+</style>
+
+<script>
+  // Theme toggle functionality
+  function initTheme() {
+    const theme = localStorage.getItem("theme") || "light";
+    document.documentElement.setAttribute("data-theme", theme);
+  }
+
+  // Run on page load
+  initTheme();
+
+  // Listen for theme changes
+  document.addEventListener("themechange", () => {
+    initTheme();
+  });
+</script>
