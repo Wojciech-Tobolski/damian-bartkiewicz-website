@@ -265,3 +265,8 @@ public/images/medical-photos/
 ---
 
 **Jedno zdjęcie już wygląda świetnie! Kontynuuj z tymi promptami - będzie profesjonalnie!** 🏥✨
+
+
+
+
+

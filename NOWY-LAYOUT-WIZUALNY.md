@@ -128,3 +128,8 @@ Zrobię teraz:
 
 **Zaczynam przebudowę na bardziej wizualną wersję!** 📸✨
 
+
+
+
+
+

@@ -5,7 +5,7 @@
 <nav class="navbar">
   <div class="nav-container">
     <div class="nav-logo">
-      <span class="logo-text">lek. Damian Bartkiewicz</span>
+      <span class="logo-text">lek. Damian Bartkiewicz </span>
       <span class="logo-subtitle">Ortopeda | Medycyna Sportowa</span>
     </div>
 
@@ -16,10 +16,8 @@
     </button>
 
     <ul class="nav-menu">
-      <li><a href="#o-mnie">O mnie</a></li>
-      <li><a href="#lech">Lech Poznań</a></li>
-      <li><a href="#pzpn">PZPN</a></li>
-      <li><a href="#beach-soccer">Beach Soccer</a></li>
+      <li><a href="#o-mnie"> O mnie</a></li>
+      <li><a href="#lech">Kariera</a></li>
       <li><a href="#medycyna-sportowa">Medycyna</a></li>
       <li><a href="#zabiegi">Zabiegi</a></li>
       <li><a href="#konferencje">Rozwój</a></li>
@@ -267,7 +265,7 @@
 <script>
   // Mobile menu toggle
   const menuBtn = document.querySelector(".mobile-menu-btn");
-  const navMenu = document.querySelector(".nav-menu");
+  const navMenu = document.querySelector<HTMLElement>(".nav-menu");
 
   menuBtn?.addEventListener("click", () => {
     const isOpen = navMenu?.style.right === "0px";
@@ -277,13 +275,16 @@
   });
 
   // Close menu on link click
-  document.querySelectorAll(".nav-menu a").forEach((link) => {
-    link.addEventListener("click", () => {
-      if (navMenu && window.innerWidth <= 1024) {
-        navMenu.style.right = "-100%";
-      }
+  document
+    .querySelectorAll<HTMLAnchorElement>(".nav-menu a")
+    .forEach((link) => {
+      link.addEventListener("click", () => {
+        const menu = document.querySelector<HTMLElement>(".nav-menu");
+        if (menu && window.innerWidth <= 1024) {
+          menu.style.right = "-100%";
+        }
+      });
     });
-  });
 
   // Navbar scroll effect
   window.addEventListener("scroll", () => {

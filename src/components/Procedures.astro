@@ -27,101 +27,35 @@
         </p>
       </div>
 
-      <div class="procedures-grid">
-        <div class="procedure-card">
-          <div class="procedure-header">
-            <div class="procedure-icon">🦴</div>
-            <h3>Bark</h3>
-          </div>
-          <ul class="procedure-list">
-            <li>Artroskopia barku</li>
-            <li>Leczenie uszkodzeń stożka rotatorów</li>
-            <li>Niestabilność barku</li>
-            <li>Zespół ciasnoty podbarkowej</li>
-          </ul>
-        </div>
-
-        <div class="procedure-card">
-          <div class="procedure-header">
-            <div class="procedure-icon">🤲</div>
-            <h3>Ręka i nadgarstek</h3>
-          </div>
-          <ul class="procedure-list">
-            <li>Zespół cieśni nadgarstka</li>
-            <li>Palec trzaskający</li>
-            <li>Przykurcz Dupuytrena</li>
-            <li>Uszkodzenia ścięgien</li>
-          </ul>
-        </div>
-
-        <div class="procedure-card">
-          <div class="procedure-header">
-            <div class="procedure-icon">💪</div>
-            <h3>Łokieć</h3>
-          </div>
-          <ul class="procedure-list">
-            <li>Łokieć tenisisty</li>
-            <li>Łokieć golfisty</li>
-            <li>Artroskopia łokcia</li>
-            <li>Kontuzje więzadeł</li>
-          </ul>
-        </div>
-
-        <div class="procedure-card">
-          <div class="procedure-header">
-            <div class="procedure-icon">🦵</div>
-            <h3>Kolano</h3>
-          </div>
-          <ul class="procedure-list">
-            <li>Artroskopia kolana</li>
-            <li>Uszkodzenia łąkotek</li>
-            <li>Rekonstrukcje więzadeł ACL/PCL</li>
-            <li>Uszkodzenia chrząstki</li>
-          </ul>
-        </div>
-
-        <div class="procedure-card">
-          <div class="procedure-header">
-            <div class="procedure-icon">🦶</div>
-            <h3>Staw skokowy i stopa</h3>
-          </div>
-          <ul class="procedure-list">
-            <li>Artroskopia stawu skokowego</li>
-            <li>Niestabilność stawu skokowego</li>
-            <li>Paluch koślawy</li>
-            <li>Uszkodzenia ścięgien</li>
-          </ul>
-        </div>
-
-        <div class="procedure-card highlight">
-          <div class="procedure-header">
-            <div class="procedure-icon">💉</div>
-            <h3>Medycyna regeneracyjna</h3>
-          </div>
-          <ul class="procedure-list">
-            <li>Osocze bogatopłytkowe (PRP)</li>
-            <li>Iniekcje dostawowe</li>
-            <li>Terapie biologiczne</li>
-            <li>Leczenie zachowawcze</li>
-          </ul>
-        </div>
-      </div>
-
       <div class="procedures-gallery">
         <h3 class="gallery-title">Galeria zabiegów</h3>
         <div class="procedures-grid-gallery">
-          <div class="procedure-photo-item">
-            <img src="/images/procedures/procedure-1.jpg" alt="Zabieg" />
-          </div>
-          <div class="procedure-photo-item">
-            <img src="/images/procedures/procedure-2.jpg" alt="Zabieg" />
-          </div>
-          <div class="procedure-photo-item">
-            <img src="/images/procedures/procedure-3.jpg" alt="Zabieg" />
-          </div>
-          <div class="procedure-photo-item">
-            <img src="/images/procedures/procedure-4.jpg" alt="Zabieg" />
-          </div>
+          {
+            [
+              {
+                src: "/images/procedures/procedure-1.jpg",
+                alt: "Artroskopia kolana",
+              },
+              {
+                src: "/images/procedures/procedure-2.jpg",
+                alt: "Zespół operacyjny",
+              },
+              {
+                src: "/images/procedures/Artroskopia%20barku.jpg",
+                alt: "Artroskopia barku",
+              },
+              {
+                src: "/images/procedures/procedure-4.jpg",
+                alt: "Przygotowanie narzędzi chirurgicznych",
+              },
+            ].map((photo) => (
+              <figure class="procedure-photo-item">
+                <div class="procedure-photo-frame">
+                  <img src={photo.src} alt={photo.alt} loading="lazy" />
+                </div>
+              </figure>
+            ))
+          }
         </div>
       </div>
     </div>
@@ -194,95 +128,6 @@
     color: var(--lech-blue);
   }
 
-  .procedures-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
-  }
-
-  .procedure-card {
-    background: var(--bg-secondary);
-    padding: 2.5rem;
-    border-radius: 20px;
-    transition: all 0.3s ease;
-    border: 2px solid var(--border-color);
-  }
-
-  .procedure-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 40px var(--shadow-color);
-    border-color: var(--gold-accent);
-  }
-
-  .procedure-card.highlight {
-    background: linear-gradient(
-      135deg,
-      var(--lech-blue),
-      var(--lech-dark-blue)
-    );
-    color: white;
-  }
-
-  .procedure-header {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    margin-bottom: 1.5rem;
-    padding-bottom: 1rem;
-    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
-  }
-
-  .procedure-card.highlight .procedure-header {
-    border-bottom-color: rgba(255, 255, 255, 0.3);
-  }
-
-  .procedure-icon {
-    font-size: 2.5rem;
-  }
-
-  .procedure-header h3 {
-    font-size: 1.4rem;
-    font-weight: 700;
-    color: var(--text-primary);
-    transition: color 0.3s ease;
-  }
-
-  .procedure-card.highlight h3 {
-    color: var(--lech-gold);
-  }
-
-  .procedure-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 0.8rem;
-  }
-
-  .procedure-list li {
-    font-size: 1rem;
-    line-height: 1.5;
-    color: var(--text-secondary);
-    padding-left: 1.5rem;
-    position: relative;
-    transition: color 0.3s ease;
-  }
-
-  .procedure-card.highlight .procedure-list li {
-    color: rgba(255, 255, 255, 0.9);
-  }
-
-  .procedure-list li::before {
-    content: "✓";
-    position: absolute;
-    left: 0;
-    color: var(--lech-blue);
-    font-weight: 700;
-  }
-
-  .procedure-card.highlight .procedure-list li::before {
-    color: var(--lech-gold);
-  }
-
   .procedures-gallery {
     margin-top: 3rem;
   }
@@ -297,43 +142,38 @@
 
   .procedures-grid-gallery {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
   }
 
   .procedure-photo-item {
-    position: relative;
-    aspect-ratio: 1;
-    border-radius: 15px;
-    overflow: hidden;
+    border-radius: 16px;
     border: 2px solid var(--gold-accent);
-    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    background: var(--bg-secondary);
+    padding: 0.25rem;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+
+  .procedure-photo-frame {
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    align-items: center;
   }
 
   .procedure-photo-item:hover {
-    transform: scale(1.05);
-    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(212, 175, 55, 0.35);
   }
 
-  .procedure-photo-item img {
+  .procedure-photo-frame img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.5s ease;
-  }
-
-  .procedure-photo-item:hover img {
-    transform: scale(1.1);
-  }
-
-  @media (max-width: 1024px) {
-    .procedures-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-
-    .procedures-grid-gallery {
-      grid-template-columns: repeat(2, 1fr);
-    }
+    height: auto;
+    display: block;
   }
 
   @media (max-width: 640px) {
@@ -353,12 +193,8 @@
       font-size: 1rem;
     }
 
-    .procedures-grid {
-      grid-template-columns: 1fr;
-    }
-
     .procedures-grid-gallery {
-      grid-template-columns: 1fr;
+      justify-content: center;
     }
   }
 </style>

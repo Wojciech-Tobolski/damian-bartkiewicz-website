@@ -1,0 +1,155 @@
+---
+const galleryImages = [
+  { file: "lech-gallery-1.jpg", alt: "Piast Gliwice vs Lech Poznań" },
+  { file: "lech-gallery-2.jpg", alt: "Stal Mielec vs Lech Poznań" },
+  { file: "lech-gallery-3.jpg", alt: "Cracovia vs Lech Poznań" },
+  { file: "lech-gallery-4.jpg", alt: "Wisła Kraków vs Lech Poznań" },
+  { file: "lech-gallery-5.jpg", alt: "Świętowanie zwycięstwa Ekstraklasy" },
+  { file: "lech-gallery-6.jpg", alt: "Lech Poznań – Widzew Łódź" },
+  { file: "lech-gallery-7.jpg", alt: "Sztab przy interwencji medycznej" },
+  { file: "lech-gallery-8.jpg", alt: "Ławka rezerwowych Lecha" },
+  { file: "lech-gallery-9.jpg", alt: "Superpuchar Polski" },
+  { file: "lech-gallery-10.jpg", alt: "Ekstraklasa 2024/25" },
+  { file: "lech-gallery-11.jpg", alt: "Puchar Polski" },
+  { file: "lech-gallery-12.webp", alt: "Sztab medyczny Lecha Poznań" },
+  { file: "lech-gallery-13.jpg", alt: "Lech Poznań mistrz Polski 2022" },
+  { file: "lech-gallery-14.jpg", alt: "Apollon Limassol - Lech Poznań" },
+  { file: "lech-gallery-15.jpg", alt: "SL Benfica - Lech Poznań" },
+  { file: "lech-gallery-16.jpg", alt: "Sesja drużynowa Lecha" },
+  { file: "lech-gallery-17.jpg", alt: "Superpuchar z Rakowem" },
+  { file: "lech-gallery-18.jpg", alt: "Rehabilitacja na murawie" },
+  { file: "lech-gallery-19.jpg", alt: "Przygotowanie zawodników" },
+  { file: "lech-gallery-20.jpg", alt: "Opieka medyczna podczas meczu" },
+  { file: "lech-gallery-21.jpg", alt: "Sztab przy linii bocznej" },
+  { file: "lech-gallery-22.jpg", alt: "Konfetti po zwycięstwie" },
+  { file: "lech-gallery-23.jpg", alt: "Konsultacja na ławce" },
+  { file: "lech-gallery-24.jpg", alt: "Diagnoza urazu przy ławce" },
+  { file: "lech-gallery-25.jpg", alt: "Trening bramkarski Lecha" },
+  { file: "lech-gallery-26.jpg", alt: "Sztab przy pracy" },
+  { file: "lech-gallery-27.jpg", alt: "Wsparcie na murawie" },
+  { file: "lech-gallery-28.jpg", alt: "Mobilizacja przed meczem" },
+];
+
+const buildLoop = (row: typeof galleryImages) => [...row, ...row];
+---
+
+<div class="orbit-gallery" aria-label="Galeria zdjęć Lecha Poznań w ruchu">
+  <div class="orbit-row">
+    {buildLoop(galleryImages).map((image, idx) => (
+      <figure class="orbit-card" key={`row-a-${idx}`}>
+        <input type="checkbox" class="orbit-toggle" id={`card-${idx}`} />
+        <label class="orbit-frame" for={`card-${idx}`} tabindex="0">
+          <img
+            src={`/images/lech/gallery/${image.file}`}
+            alt={image.alt}
+            loading="lazy"
+          />
+        </label>
+      </figure>
+    ))}
+  </div>
+</div>
+
+<style>
+  .orbit-gallery {
+    position: relative;
+    width: 100%;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .orbit-row {
+    display: flex;
+    gap: 2rem;
+    width: max-content;
+    animation: orbit-scroll 120s linear infinite;
+  }
+
+  .orbit-row:hover {
+    animation-play-state: paused;
+  }
+
+  .orbit-card {
+    flex: 0 0 420px;
+    height: 280px;
+    margin: 0;
+    transform: translateZ(0);
+    perspective: 1200px;
+  }
+
+  .orbit-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .orbit-frame {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 28px 70px rgba(1, 7, 20, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.05);
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.6s ease, box-shadow 0.6s ease, border-color 0.6s ease;
+    transform-origin: center;
+  }
+
+  .orbit-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+
+  .orbit-frame:focus-visible {
+    outline: 2px solid var(--lech-gold);
+    outline-offset: 4px;
+  }
+
+  .orbit-toggle:checked + .orbit-frame {
+    position: relative;
+    z-index: 5;
+    transform: scale(1.4) translateY(-15px);
+    box-shadow: 0 35px 90px rgba(0, 0, 0, 0.55);
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+
+  .orbit-toggle:checked + .orbit-frame img {
+    transform: scale(1.08);
+  }
+
+  @keyframes orbit-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .orbit-card {
+      flex-basis: 320px;
+      height: 210px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .orbit-row {
+      gap: 1rem;
+    }
+
+    .orbit-card {
+      flex-basis: 230px;
+      height: 150px;
+    }
+  }
+</style>
+

@@ -21,8 +21,7 @@
         <h4>Szybkie linki</h4>
         <ul>
           <li><a href="#o-mnie">O mnie</a></li>
-          <li><a href="#lech">Lech Poznań</a></li>
-          <li><a href="#pzpn">PZPN</a></li>
+          <li><a href="#lech">Kariera</a></li>
           <li><a href="#medycyna-sportowa">Medycyna Sportowa</a></li>
           <li><a href="#zabiegi">Zabiegi</a></li>
           <li><a href="#konferencje">Rozwój</a></li>
@@ -68,18 +67,33 @@
 
 <style>
   .footer {
-    background: linear-gradient(
-      135deg,
-      var(--lech-dark-blue),
-      var(--lech-blue)
-    );
+    background: linear-gradient(135deg, #001f3f, #003d7a, var(--lech-blue));
     color: white;
     padding: 4rem 2rem 2rem;
+    position: relative;
+  }
+
+  .footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      135deg,
+      rgba(0, 31, 63, 0.95) 0%,
+      rgba(0, 61, 122, 0.9) 50%,
+      rgba(0, 92, 171, 0.85) 100%
+    );
+    z-index: 0;
   }
 
   .footer-content {
     max-width: 1400px;
     margin: 0 auto;
+    position: relative;
+    z-index: 1;
   }
 
   .footer-main {

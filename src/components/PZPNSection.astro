@@ -1,71 +1,65 @@
 ---
-
+const pzpnHero = {
+  src: "/images/pzpn/pzpn-3.jpg",
+  alt: "Zaplecze medyczne reprezentacji Polski",
+};
 ---
 
-<section class="pzpn-section" id="pzpn">
+<section class="national-section" id="pzpn">
   <div class="container">
     <div class="section-header">
-      <div class="section-logo-container">
-        <img
-          src="/images/logos/PZPN-logo.png"
-          alt="PZPN"
-          class="section-logo"
-        />
-      </div>
-      <span class="section-label">Polski Związek Piłki Nożnej</span>
-      <h2 class="section-title">PZPN</h2>
+      <span class="section-label">Rozwój & kariera</span>
+      <h2 class="section-title">PZPN i Beach Soccer w medycynie sportowej</h2>
     </div>
 
-    <div class="pzpn-content">
-      <div class="pzpn-main">
-        <div class="pzpn-card">
-          <div class="card-icon">🏅</div>
-          <div class="card-content">
-            <h3>Szkolenia i konferencje PZPN</h3>
-            <p>
-              Od <strong>2022 roku</strong> aktywnie uczestniczę w szkoleniu lekarzy
-              podczas konferencji i kursów organizowanych przez Polski Związek Piłki
-              Nożnej.
-            </p>
-            <p>
-              Dzięki programom naukowym PZPN oraz UEFA pogłębiam swoją wiedzę na
-              temat medycyny footballu oraz medycyny sportowej.
-            </p>
+    <div class="national-content">
+      <article class="detail-card detail-card--pzpn">
+        <div class="detail-text">
+          <div class="detail-logo">
+            <img src="/images/logos/PZPN-logo.png" alt="Logo PZPN" />
           </div>
+          <span class="detail-label">PZPN</span>
+          <h3>Szkolenia i zabezpieczenie kadr</h3>
+          <p>
+            Od 2022 roku aktywnie uczestniczę w szkoleniu lekarzy podczas
+            konferencji i kursów organizowanych przez Polski Związek Piłki
+            Nożnej. Dzięki programom naukowym PZPN oraz UEFA pogłębiam swoją
+            wiedzę na temat medycyny footballu oraz medycyny sportowej.
+          </p>
         </div>
+        <figure class="hero-photo">
+          <img src={pzpnHero.src} alt={pzpnHero.alt} loading="lazy" />
+        </figure>
+      </article>
 
-        <div class="pzpn-card highlight">
-          <div class="card-icon">🏖️</div>
-          <div class="card-content">
-            <h3>Kadra Piłki Nożnej Plażowej Kobiet</h3>
-            <p>
-              Od <strong>2023 roku</strong> pełnię opiekę nad <strong
-                >kadrą Piłki Nożnej Plażowej Kobiet</strong
-              >, która zdobyła między innymi:
-            </p>
-            <ul class="achievements-list">
-              <li>🏆 Mistrzostwo Europy</li>
-              <li>🥇 Puchar Europy</li>
-            </ul>
-          </div>
+      <article class="detail-card detail-card--beach">
+        <div class="detail-text">
+          <span class="detail-label">Beach Soccer Women</span>
+          <h3>Mistrzowskie osiągnięcia</h3>
+          <p>
+            Od 2023 roku pełnię opiekę nad kadrą Piłki Nożnej Plażowej Kobiet,
+            która zdobyła między innymi Mistrzostwo Europy i Puchar Europy.
+            Stała obecność na zgrupowaniach pozwala prowadzić zawodniczki przez
+            cały cykl przygotowań i regeneracji.
+          </p>
         </div>
-      </div>
-
-      <div class="pzpn-image">
-        <div class="pzpn-gallery">
-          <img src="/images/pzpn/pzpn-1.jpg" alt="PZPN" class="pzpn-photo" />
-          <img src="/images/pzpn/pzpn-2.jpg" alt="PZPN" class="pzpn-photo" />
-          <img src="/images/pzpn/pzpn-3.jpg" alt="PZPN" class="pzpn-photo" />
-        </div>
-      </div>
+        <figure class="beach-card">
+          <img
+            src="/images/beach-soccer/beach-1.jpg"
+            alt="Kadrowe świętowanie Beach Soccer Women"
+            loading="lazy"
+          />
+        </figure>
+      </article>
     </div>
   </div>
 </section>
 
 <style>
-  .pzpn-section {
+  .national-section {
     padding: 6rem 2rem;
-    background: white;
+    background: var(--bg-secondary);
+    transition: background-color 0.3s ease;
   }
 
   .container {
@@ -75,198 +69,161 @@
 
   .section-header {
     text-align: center;
-    margin-bottom: 4rem;
+    margin-bottom: 3.5rem;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1rem;
-  }
-
-  .section-logo-container {
-    width: 120px;
-    height: 120px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: white;
-    border-radius: 50%;
-    padding: 15px;
-    animation: pulse 2s ease-in-out infinite;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
-    border: 3px solid var(--lech-gold);
-  }
-
-  .section-logo {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-  }
-
-  @keyframes pulse {
-    0%,
-    100% {
-      transform: scale(1);
-    }
-    50% {
-      transform: scale(1.05);
-    }
+    gap: 0.75rem;
   }
 
   .section-label {
-    display: inline-block;
-    color: var(--lech-blue);
-    font-weight: 600;
-    font-size: 0.95rem;
     text-transform: uppercase;
-    letter-spacing: 2px;
-    margin-bottom: 0.5rem;
+    letter-spacing: 2.5px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--lech-blue);
   }
 
   .section-title {
-    font-size: 3rem;
+    font-size: 2.6rem;
     font-weight: 800;
-    color: var(--text-primary);
-    margin-bottom: 1rem;
-    transition: color 0.3s ease;
+    color: #white;
+    letter-spacing: -0.5px;
   }
 
-  .pzpn-content {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 3rem;
-    align-items: start;
-  }
-
-  .pzpn-main {
+  .national-content {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: 2.5rem;
   }
 
-  .pzpn-card {
-    background: var(--light-gray);
+  .detail-card {
+    background: var(--bg-primary);
+    border-radius: 28px;
     padding: 2.5rem;
-    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(10, 38, 71, 0.12);
+    display: grid;
+    grid-template-columns: minmax(260px, 1fr) minmax(320px, 1.2fr);
+    gap: 1.75rem;
+    align-items: center;
+  }
+
+  .detail-card--pzpn {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #031430, #092a55 55%, #0b3b65);
+    color: rgba(255, 255, 255, 0.92);
+  }
+
+  .detail-card--pzpn .detail-text {
+    position: relative;
+    z-index: 1;
+  }
+
+  .detail-card--beach {
+    grid-template-columns: minmax(260px, 1fr) minmax(280px, 0.85fr);
+  }
+
+  .detail-text {
     display: flex;
-    gap: 2rem;
-    transition: all 0.3s ease;
+    flex-direction: column;
+    gap: 0.85rem;
+    color: var(--text-secondary);
   }
 
-  .pzpn-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  .detail-card--pzpn .detail-text {
+    color: rgba(255, 255, 255, 0.92);
   }
 
-  .pzpn-card.highlight {
-    background: linear-gradient(
-      135deg,
-      var(--lech-blue),
-      var(--lech-dark-blue)
-    );
-    color: white;
-  }
-
-  .card-icon {
-    font-size: 3.5rem;
-    flex-shrink: 0;
-  }
-
-  .card-content h3 {
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin-bottom: 1rem;
-    color: inherit;
-  }
-
-  .pzpn-card.highlight h3 {
+  .detail-label {
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
     color: var(--lech-gold);
   }
 
-  .card-content p {
-    font-size: 1.1rem;
+  .detail-logo {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.6rem;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  }
+
+  .detail-logo img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+  }
+
+  .detail-text h3 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin: 0;
+  }
+
+  .detail-card--pzpn .detail-text h3 {
+    color: white;
+  }
+
+  .detail-text p {
+    margin: 0;
     line-height: 1.7;
-    margin-bottom: 1rem;
   }
 
-  .pzpn-card.highlight p {
-    color: rgba(255, 255, 255, 0.95);
+  .detail-card--pzpn .detail-text p {
+    color: rgba(255, 255, 255, 0.85);
   }
 
-  .achievements-list {
-    list-style: none;
-    margin-top: 1.5rem;
+  .hero-photo {
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 22px 50px rgba(10, 38, 71, 0.18);
   }
 
-  .achievements-list li {
-    font-size: 1.2rem;
-    font-weight: 600;
-    padding: 0.8rem 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  }
-
-  .achievements-list li:last-child {
-    border-bottom: none;
-  }
-
-  .pzpn-image {
-    position: sticky;
-    top: 100px;
-  }
-
-  .pzpn-gallery {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .pzpn-photo {
+  .hero-photo img {
     width: 100%;
-    aspect-ratio: 4/3;
-    object-fit: cover;
-    border-radius: 15px;
-    border: 2px solid var(--gold-accent);
-    transition: all 0.3s ease;
+    height: auto;
+    display: block;
   }
 
-  .pzpn-photo:hover {
-    transform: scale(1.05);
-    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+  .beach-card {
+    max-width: clamp(280px, 55vw, 520px);
+    justify-self: center;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 22px 50px rgba(10, 38, 71, 0.18);
+  }
+
+  .beach-card img {
+    width: 100%;
+    height: auto;
+    display: block;
   }
 
   @media (max-width: 1024px) {
-    .pzpn-content {
+    .national-content {
+      gap: 2rem;
+    }
+
+    .detail-card,
+    .detail-card--beach {
       grid-template-columns: 1fr;
-    }
-
-    .pzpn-card {
-      flex-direction: column;
-      text-align: center;
-    }
-
-    .pzpn-image {
-      position: static;
     }
   }
 
   @media (max-width: 640px) {
-    .pzpn-section {
+    .national-section {
       padding: 4rem 1.5rem;
     }
 
-    .section-title {
-      font-size: 2rem;
-    }
-
-    .pzpn-card {
-      padding: 2rem;
-    }
-
-    .card-content h3 {
-      font-size: 1.2rem;
-    }
-
-    .card-content p {
-      font-size: 1rem;
+    .detail-card {
+      padding: 1.8rem;
     }
   }
 </style>

@@ -1,5 +1,42 @@
 ---
-
+const conferencePhotos = [
+  {
+    src: "/images/conferences/p-conf-2.jpg",
+    alt: "Warsztaty kadry narodowej",
+    label: "Kursy PZPN",
+    layout: "vertical",
+  },
+  {
+    src: "/images/conferences/p-conf-4.jpg",
+    alt: "Warsztaty UEFA",
+    label: "Szkolenia UEFA",
+    layout: "vertical",
+  },
+  {
+    src: "/images/conferences/p-conf-5.jpg",
+    alt: "Szkolenia medyczne",
+    label: "Diagnostyka i regeneracja",
+    layout: "vertical",
+  },
+  {
+    src: "/images/conferences/p-IMG_8508.jpg",
+    alt: "Międzynarodowe kursy",
+    label: "Kursy zagraniczne",
+    layout: "vertical",
+  },
+  {
+    src: "/images/conferences/IMG_0796.jpg",
+    alt: "Konferencje UEFA",
+    label: "Konferencje UEFA",
+    layout: "horizontal",
+  },
+  {
+    src: "/images/conferences/IMG_5700.jpg",
+    alt: "Isokinetic Congress",
+    label: "Isokinetic Congress",
+    layout: "horizontal",
+  },
+];
 ---
 
 <section class="conferences" id="konferencje">
@@ -32,36 +69,16 @@
       </div>
 
       <div class="conference-gallery">
-        <div class="conf-photo-wrapper">
-          <img
-            src="/images/conferences/conf-1.jpg"
-            alt="Konferencja"
-            class="conf-photo"
-          />
-          <div class="photo-overlay">
-            <p>Kursy zagraniczne</p>
-          </div>
-        </div>
-        <div class="conf-photo-wrapper">
-          <img
-            src="/images/conferences/conf-2.jpg"
-            alt="Konferencja"
-            class="conf-photo"
-          />
-          <div class="photo-overlay">
-            <p>Rozwój zawodowy</p>
-          </div>
-        </div>
-        <div class="conf-photo-wrapper">
-          <img
-            src="/images/conferences/conf-3.jpg"
-            alt="Konferencja"
-            class="conf-photo"
-          />
-          <div class="photo-overlay">
-            <p>Szkolenia PZPN</p>
-          </div>
-        </div>
+        {
+          conferencePhotos.map(({ src, alt, label, layout }) => (
+            <figure class={`conf-photo-wrapper ${layout ?? ""}`}>
+              <img src={src} alt={alt} class="conf-photo" loading="lazy" />
+              <figcaption class="photo-overlay">
+                <p>{label}</p>
+              </figcaption>
+            </figure>
+          ))
+        }
       </div>
 
       <div class="memberships">
@@ -104,27 +121,14 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(
-      135deg,
-      var(--lech-dark-blue) 0%,
-      var(--lech-blue) 100%
-    );
+    background:
+      linear-gradient(135deg, rgba(0, 27, 54, 0.85), rgba(0, 57, 118, 0.9)),
+      url("/images/conferences/conf-1.jpg") center/cover;
     z-index: -1;
   }
 
   .overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: repeating-linear-gradient(
-      45deg,
-      transparent,
-      transparent 35px,
-      rgba(255, 255, 255, 0.02) 35px,
-      rgba(255, 255, 255, 0.02) 70px
-    );
+    display: none;
   }
 
   .container {
@@ -194,18 +198,31 @@
 
   .conference-gallery {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    grid-auto-flow: dense;
+    justify-items: center;
   }
 
   .conf-photo-wrapper {
     position: relative;
-    aspect-ratio: 4/3;
     border-radius: 20px;
     overflow: hidden;
     border: 3px solid var(--lech-gold);
     transition: all 0.3s ease;
     cursor: pointer;
+    width: 100%;
+    max-width: 520px;
+    background: rgba(0, 0, 0, 0.15);
+  }
+
+  .conf-photo-wrapper.vertical {
+    max-width: 320px;
+  }
+
+  .conf-photo-wrapper.horizontal {
+    grid-column: span 2;
+    max-width: 640px;
   }
 
   .conf-photo-wrapper:hover {
@@ -215,8 +232,8 @@
 
   .conf-photo {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    display: block;
     transition: transform 0.5s ease;
   }
 
@@ -288,7 +305,11 @@
 
   @media (max-width: 1024px) {
     .conference-gallery {
-      grid-template-columns: 1fr;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+
+    .conf-photo-wrapper.horizontal {
+      grid-column: span 1;
     }
 
     .membership-list {

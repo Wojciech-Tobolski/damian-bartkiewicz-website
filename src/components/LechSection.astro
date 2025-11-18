@@ -1,5 +1,5 @@
 ---
-
+import LechGalleryGrid from "./LechGalleryGrid.astro";
 ---
 
 <section class="lech-section" id="lech">
@@ -22,78 +22,68 @@
 
     <div class="lech-content">
       <div class="lech-text">
-        <p class="lead">
-          Od <strong>2019 roku</strong> jestem zatrudniony w KKS Lech Poznań. Razem
-          z Klubem uczestniczyłem we wszystkich możliwych rozgrywkach piłkarskich.
-        </p>
+        <div class="key-competitions">
+          <div class="competitions-content">
+            <div class="competitions-list">
+              <p class="competitions-intro">
+                Od 2019 roku odpowiadam za kompleksową opiekę medyczną
+                pierwszego zespołu, Akademii oraz drużyn rezerw KKS Lech Poznań.
+                Moja praca obejmuje diagnostykę na boisku, planowanie terapii i
+                prowadzenie zawodników przez cały cykl powrotu do gry.
+              </p>
 
-        <div class="achievements">
-          <h3>Rozgrywki, w których uczestniczyłem</h3>
-          <div class="competition-grid">
-            <div class="competition-item">
-              <span class="trophy">🏆</span>
-              <span>Liga Mistrzów</span>
-            </div>
-            <div class="competition-item">
-              <span class="trophy">⚽</span>
-              <span>Liga Europy</span>
-            </div>
-            <div class="competition-item">
-              <span class="trophy">🌟</span>
-              <span>Liga Konferencji</span>
-            </div>
-            <div class="competition-item">
-              <span class="trophy">🎯</span>
-              <span>Młodzieżowa Liga Mistrzów</span>
-            </div>
-            <div class="competition-item">
-              <span class="trophy">🏅</span>
-              <span>Puchar Polski</span>
-            </div>
-            <div class="competition-item">
-              <span class="trophy">🥇</span>
-              <span>Superpuchar Polski</span>
-            </div>
-            <div class="competition-item">
-              <span class="trophy">⚡</span>
-              <span>Ekstraklasa</span>
-            </div>
-            <div class="competition-item">
-              <span class="trophy">📊</span>
-              <span>II i III Liga</span>
-            </div>
-          </div>
-        </div>
+              <div class="competitions-block">
+                <h3>Najważniejsze rozgrywki</h3>
+                <ul>
+                  <li>
+                    <strong>Liga Mistrzów & Liga Europy</strong>
+                    <span
+                      >Pełne zabezpieczenie medyczne podczas kampanii UEFA.</span
+                    >
+                  </li>
+                  <li>
+                    <strong>Ekstraklasa i Puchar Polski</strong>
+                    <span
+                      >Stała obecność przy każdej kolejce i finałach krajowych.</span
+                    >
+                  </li>
+                  <li>
+                    <strong>Młodzieżowe rozgrywki UEFA</strong>
+                    <span
+                      >Wsparcie zespołów U15–U19 w turniejach międzynarodowych.</span
+                    >
+                  </li>
+                </ul>
+              </div>
 
-        <div class="current-role">
-          <div class="role-icon">👨‍⚕️</div>
-          <div class="role-content">
-            <h3>Obecna funkcja</h3>
-            <p>
-              Od <strong>2023 roku</strong> jestem <strong
-                >Szefem Sztabu Medycznego Lecha Poznań</strong
-              > i opiekuję się zespołami <strong>U15, U17, U19</strong> oraz <strong
-                >zespołem rezerw</strong
-              > Lecha Poznań.
-            </p>
+              <div class="role-block">
+                <h3>Obecna funkcja</h3>
+                <p>
+                  Od <strong>2023 roku</strong> pełnię rolę
+                  <strong>Szefa Sztabu Medycznego Lecha Poznań</strong>,
+                  prowadząc interdyscyplinarny zespół lekarzy, fizjoterapeutów i
+                  diagnostów.
+                </p>
+              </div>
+            </div>
+
+            <figure class="competitions-photo">
+              <img
+                src="/images/lech/gallery/511620070_10171801965915464_7594298542453998181_n.jpg"
+                alt="Świętowanie mistrzostwa Polski przez Lecha Poznań"
+                loading="lazy"
+              />
+              <figcaption>
+                Świętowanie mistrzowskiego sezonu 2021/2022
+              </figcaption>
+            </figure>
           </div>
         </div>
       </div>
 
       <div class="lech-gallery-preview">
-        <div class="gallery-grid">
-          <div class="gallery-item">
-            <img src="/images/lech/lech-1.jpg" alt="Lech Poznań" />
-          </div>
-          <div class="gallery-item">
-            <img src="/images/lech/lech-2.jpg" alt="Lech Poznań" />
-          </div>
-          <div class="gallery-item">
-            <img src="/images/lech/lech-3.jpg" alt="Lech Poznań" />
-          </div>
-          <div class="gallery-item">
-            <img src="/images/lech/lech-4.jpg" alt="Lech Poznań" />
-          </div>
+        <div class="gallery-shell">
+          <LechGalleryGrid />
         </div>
       </div>
     </div>
@@ -104,7 +94,11 @@
   .lech-section {
     position: relative;
     padding: 6rem 2rem;
-    background: var(--lech-blue);
+    background: radial-gradient(
+      circle at top,
+      rgba(0, 120, 210, 0.45),
+      rgba(2, 8, 24, 0.95)
+    );
     color: white;
     overflow: hidden;
   }
@@ -116,37 +110,16 @@
     width: 100%;
     height: 100%;
     z-index: 0;
-    opacity: 0.1;
   }
 
   .blue-pattern {
     position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: repeating-linear-gradient(
-      45deg,
-      transparent,
-      transparent 35px,
-      rgba(255, 255, 255, 0.03) 35px,
-      rgba(255, 255, 255, 0.03) 70px
-    );
-  }
-
-  .blue-pattern::before {
-    content: "";
-    position: absolute;
-    top: -50%;
-    right: -20%;
-    width: 800px;
-    height: 800px;
-    background: radial-gradient(
-      circle,
-      rgba(255, 255, 255, 0.05) 0%,
-      transparent 70%
-    );
-    border-radius: 50%;
+    inset: 0;
+    background:
+      linear-gradient(135deg, rgba(2, 13, 25, 0.85), rgba(0, 37, 80, 0.9)),
+      url("/images/background/lech.jpg") center/cover;
+    opacity: 0.7;
+    mix-blend-mode: multiply;
   }
 
   .container {
@@ -213,10 +186,9 @@
   }
 
   .lech-content {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: 4rem;
-    align-items: start;
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
   }
 
   .lech-text {
@@ -225,74 +197,104 @@
     gap: 2.5rem;
   }
 
-  .lead {
-    font-size: 1.3rem;
-    line-height: 1.8;
-    color: rgba(255, 255, 255, 0.95);
+  .key-competitions {
+    padding: 2rem;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(12px);
   }
 
-  .achievements h3 {
-    font-size: 1.5rem;
+  .competitions-content {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 1.5rem;
+    align-items: stretch;
+  }
+
+  .competitions-block h3 {
+    font-size: 1.4rem;
     font-weight: 700;
     color: var(--lech-gold);
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.25rem;
   }
 
-  .competition-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+  .competitions-intro {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.92);
+    margin-bottom: 1.25rem;
+  }
+
+  .competitions-block ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
     gap: 1rem;
   }
 
-  .competition-item {
-    display: flex;
-    align-items: center;
-    gap: 0.8rem;
-    padding: 1rem 1.5rem;
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    font-weight: 600;
-    font-size: 1rem;
-    transition: all 0.3s ease;
+  .competitions-block li {
+    padding-left: 0.5rem;
+    border-left: 3px solid var(--lech-gold);
   }
 
-  .competition-item:hover {
-    background: rgba(255, 255, 255, 0.15);
-    transform: translateX(5px);
+  .competitions-block strong {
+    display: block;
+    font-size: 1.05rem;
+    margin-bottom: 0.25rem;
   }
 
-  .trophy {
-    font-size: 1.5rem;
+  .competitions-block span {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+    line-height: 1.5;
   }
 
-  .current-role {
-    display: flex;
-    gap: 1.5rem;
-    padding: 2rem;
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    border-radius: 20px;
-    border: 2px solid var(--lech-gold);
+  .role-block {
+    margin-top: 1.75rem;
+    padding: 1.5rem;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.15);
   }
 
-  .role-icon {
-    font-size: 3rem;
-    flex-shrink: 0;
-  }
-
-  .role-content h3 {
-    font-size: 1.3rem;
+  .role-block h3 {
+    font-size: 1.25rem;
     font-weight: 700;
     color: var(--lech-gold);
-    margin-bottom: 0.8rem;
+    margin-bottom: 0.75rem;
   }
 
-  .role-content p {
-    font-size: 1.1rem;
+  .role-block p {
+    font-size: 1.02rem;
     line-height: 1.7;
     color: rgba(255, 255, 255, 0.9);
+  }
+
+  .competitions-photo {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .competitions-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex: 1;
+    filter: saturate(1.05);
+  }
+
+  .competitions-photo figcaption {
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.85);
+    background: rgba(4, 20, 59, 0.7);
   }
 
   .lech-gallery-preview {
@@ -301,44 +303,53 @@
     gap: 1.5rem;
   }
 
-  .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1rem;
+  .gallery-header {
+    max-width: 720px;
   }
 
-  .gallery-item {
-    position: relative;
-    aspect-ratio: 16/10;
-    border-radius: 15px;
-    overflow: hidden;
-    border: 2px solid var(--lech-gold);
-    transition: all 0.3s ease;
+  .gallery-label {
+    display: inline-block;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+    color: var(--lech-gold);
   }
 
-  .gallery-item:hover {
-    transform: scale(1.05);
-    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+  .gallery-header h3 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
   }
 
-  .gallery-item img {
+  .gallery-header p {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+  }
+
+  .gallery-shell {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.5s ease;
-  }
-
-  .gallery-item:hover img {
-    transform: scale(1.1);
+    border: none;
+    border-radius: 26px;
+    box-shadow: 0 30px 70px rgba(1, 7, 20, 0.45);
+    background: radial-gradient(circle at 25% 25%, #1c4fa5, #071334 75%);
+    overflow: hidden;
+    padding: 1rem 0;
   }
 
   @media (max-width: 1024px) {
     .lech-content {
+      gap: 3rem;
+    }
+
+    .competitions-content {
       grid-template-columns: 1fr;
     }
 
-    .competition-grid {
-      grid-template-columns: 1fr;
+    .competitions-photo {
+      min-height: 280px;
     }
   }
 
@@ -355,9 +366,16 @@
       font-size: 1.1rem;
     }
 
-    .current-role {
-      flex-direction: column;
-      text-align: center;
+    .key-competitions {
+      padding: 1.5rem;
+    }
+
+    .competitions-photo figcaption {
+      font-size: 0.85rem;
+    }
+
+    .gallery-shell {
+      padding: 0.75rem 0;
     }
   }
 </style>
